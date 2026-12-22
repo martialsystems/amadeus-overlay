@@ -10,7 +10,7 @@ Discord for suggestions: https://discord.gg/ZafFRsRt
 
 https://github.com/user-attachments/assets/796cd394-dda2-4fa0-9cc7-15c19465914b
 
-Forked from [Amadeus](https://github.com/reflectors02/Amadeus-Project). MIT
+Forked from [Amadeus](https://github.com/reflectors02/Amadeus-Project). MIT + NO CLAUDE License (MITNC-1.0)
 
 ## Use it
 
@@ -87,5 +87,5 @@ Exact snippets: [contrib/sleep-idle/README.md](contrib/sleep-idle/README.md).
 | `contrib/sleep-idle/` | Sleep add-on for original Amadeus |
 | `start_local.command` | Starts the overlay on a Mac |
 | `start_local.bat` | Starts the overlay on Windows |
-| [LICENSE](LICENSE) | MIT for our software |
+| [LICENSE](LICENSE) | MIT + NO CLAUDE License (MITNC-1.0) for our software |
 | [NOTICE](NOTICE) | Cubism, model, and voice terms |
